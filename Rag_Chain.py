@@ -234,3 +234,4 @@ def process_youtube_url(youtube_url: str, hf_api_token: str, yt_api_key: str = N
     chain_bundle = build_rag_chain(vectorstores, hf_api_token)
     metadata = docs[0].metadata if docs else {}
     return chain_bundle, metadata
+ 
