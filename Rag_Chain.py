@@ -227,7 +227,7 @@ def ask_question(chain_bundle: dict, question: str, chat_history: list) -> dict:
 
 # ── 7. One-shot convenience function ──
 
-def process_youtube_url(youtube_url: str, hf_api_token: str) -> tuple:
+def process_youtube_url(youtube_url: str, hf_api_token: str, yt_api_key: str = None) -> tuple:
     docs = load_transcript(youtube_url)
     chunks = chunk_documents(docs)
     vectorstores = build_vectorstore(chunks)
